@@ -16,7 +16,7 @@
 if (/^#(example|join-)/.test(location.hash)) location.replace('app.html' + location.hash);
 /* ===== SETTINGS: paste values here, nothing else needs changing ===== */
 var SAVE_URL = 'join.html';        /* The sign-up quiz. Every button uses this. */
-var PAY_URL = '';         /* Stripe £29 link, from 8 December. Leave empty until then. */
+var PAY_URL = '';         /* Stripe £19 founding link. Leave empty until it exists. */
 var META_PIXEL_ID = '';   /* Meta pixel ID, e.g. '123456789012345'. Loads only after cookie consent. */
 var GOATCOUNTER = '';     /* GoatCounter code, e.g. 'strenda' for strenda.goatcounter.com. Cookie-free visit counts. */
 /* ==================================================================== */
@@ -141,7 +141,7 @@ footer .in{display:grid;gap:10px}
     <h1 id="rot" aria-live="polite">You've started again enough times. <span class="hl">This time, you won't be doing it alone.</span></h1>
     <p class="lead">Small online strength groups that start together, a real coach who checks in, and a plan built for you. From home, twice a week.</p>
     <div class="row"><a class="btn js-join" href="#founding">Save my founding place, free</a><a class="btn ghost" href="#how">How it works</a></div>
-    <p class="note">Free to save. &pound;29 a month from January (normally &pound;39), held for your first 12 months. Only 30 places.</p>
+    <p class="note">Free to save. Founding members pay &pound;19 a month (normally &pound;29), held for your first 12 months. Only 30 places. Groups start Monday 12 January.</p>
   </div>
   <div class="reel" id="reel" aria-label="How Strenda Club works, in four steps">
     <p class="cap" id="cap">1. A plan built for you<small>From your answers, with every move filmed</small></p>
@@ -153,16 +153,16 @@ footer .in{display:grid;gap:10px}
         <div class="bar"><i style="width:60%"></i></div><p class="tiny">6 of 10 moves done</p>
       </div>
       <div class="scr" data-i="1">
-        <p class="sh">Tuesday 9.30am &middot; Your group, live</p>
+        <p class="sh">Monday 7.30pm &middot; Your group, live</p>
         <div class="grid6"><span class="coachv"><video src="videos/seated-march.mp4" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video><em>Coach</em></span><span class="m"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="14" r="8" fill="#D9C3E3"/><path d="M4 40c0-9 7-15 16-15s16 6 16 15z" fill="#D9C3E3"/></svg><em>Member</em></span><span class="m"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="14" r="8" fill="#D9C3E3"/><path d="M4 40c0-9 7-15 16-15s16 6 16 15z" fill="#D9C3E3"/></svg><em>Member</em></span><span class="m"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="14" r="8" fill="#D9C3E3"/><path d="M4 40c0-9 7-15 16-15s16 6 16 15z" fill="#D9C3E3"/></svg><em>Member</em></span><span class="m"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="14" r="8" fill="#D9C3E3"/><path d="M4 40c0-9 7-15 16-15s16 6 16 15z" fill="#D9C3E3"/></svg><em>Member</em></span></div>
         <div class="live"><i></i>Live now &middot; 30 minutes</div>
         <p class="illus">Illustration of a live group session</p>
       </div>
       <div class="scr" data-i="2">
         <p class="sh">Messages &middot; Your coach</p>
-        <div class="bub">Missed you on Tuesday! No problem at all. Fancy a 10-minute version tonight? I've put it in your app.</div>
+        <div class="bub">Missed you on Monday! No problem at all. Fancy a 10-minute version tonight? I've put it in your app.</div>
         <div class="bub me">Yes please, thank you!</div>
-        <div class="wk"><p class="sh" style="margin-bottom:6px">This week</p><p><span class="ok">&#10003;</span> Group session, Tuesday</p><p><span class="ok">&#10003;</span> 10-minute catch-up, tonight</p><p><span class="no"></span> Club session, Saturday 9am</p></div>
+        <div class="wk"><p class="sh" style="margin-bottom:6px">This week</p><p><span class="ok">&#10003;</span> Group session, Monday</p><p><span class="ok">&#10003;</span> 10-minute catch-up, tonight</p><p><span class="no"></span> Club session, Thursday 7.30pm</p></div>
         <p class="tiny">Miss a session and your coach checks in within a day</p>
       </div>
       <div class="scr" data-i="3">
@@ -220,8 +220,8 @@ footer .in{display:grid;gap:10px}
   <h2>When the groups meet</h2>
   <p class="note" style="font-size:1rem">Planned times for the founding groups. You choose yours when you save your place. Times are confirmed by 5 January.</p>
   <div class="ways" style="grid-template-columns:repeat(2,1fr)">
-    <div class="card"><h3>Your group session (choose one)</h3><p>Monday 7.30pm &middot; Tuesday 9.30am &middot; Wednesday 7.30pm<br>30 minutes, live, the same group every week.</p></div>
-    <div class="card"><h3>The club session (everyone)</h3><p>Saturday 9am<br>30 minutes, live. Recorded, so you can do it later if you can't make it.</p></div>
+    <div class="card"><h3>Your group session (choose one)</h3><p>Monday 7.30pm &middot; Wednesday 7.30pm &middot; Thursday 12.30pm<br>30 minutes, live, the same group every week.</p></div>
+    <div class="card"><h3>The club session (everyone)</h3><p>Thursday 7.30pm<br>30 minutes, live. Recorded, so you can do it later if you can't make it.</p></div>
   </div>
 </div></section>
 
@@ -239,14 +239,14 @@ footer .in{display:grid;gap:10px}
     <div>
       <p class="eyebrow">Founding members</p>
       <h2 style="margin-top:8px">Be one of the first 30</h2>
-      <p class="price" style="margin-top:20px">&pound;29<span> a month</span></p>
-      <p style="margin-top:8px"><s style="color:var(--muted)">&pound;39</s> <strong>Your price is held for your first 12 months.</strong> That's &pound;120 saved.</p>
+      <p class="price" style="margin-top:20px">&pound;19<span> a month</span></p>
+      <p style="margin-top:8px"><s style="color:var(--muted)">&pound;29</s> <strong>Your price is held for your first 12 months.</strong> That's &pound;120 saved.</p>
       <div class="row"><a class="btn js-join" href="#founding" id="joinmain">Save my place, free</a></div>
       <p class="note" id="joinnote">Saving a place is free and commits you to nothing. It takes 30 seconds.</p>
       <h3 style="margin-top:26px">What happens next</h3>
       <ol class="note" style="padding-left:20px;margin-top:8px;display:grid;gap:6px">
         <li>Save your place (free) and tell us which group time suits you.</li>
-        <li>From 8 December, confirm with your first &pound;29. Refundable until your group starts.</li>
+        <li>Early January, confirm with your first &pound;19. Refundable until your group starts.</li>
         <li>Early January: a short health check, your plan in the app, and you meet your group.</li>
         <li>12 January: your group starts.</li>
       </ol>
@@ -273,8 +273,8 @@ footer .in{display:grid;gap:10px}
   <details><summary>Do I need to be fit already?</summary><p>No. You don't have to arrive disciplined, confident or fit. That is what the group and your coach are for.</p></details>
   <details><summary>What equipment do I need?</summary><p>A sturdy chair and a little space. Hand weights or full water bottles help later but are optional.</p></details>
   <details><summary>Do I have to be on camera?</summary><p>No. Your camera is optional. You can follow along and ask questions without being on screen. If you turn it on, your coach can check your technique.</p></details>
-  <details><summary>When are the sessions?</summary><p>Group sessions are planned for Monday 7.30pm, Tuesday 9.30am or Wednesday 7.30pm (you choose one), plus the club session on Saturday at 9am, which is recorded. Times are confirmed by 5 January.</p></details>
-  <details><summary>Do I pay anything now?</summary><p>No. Saving your place is free. From 8 December you can confirm it with your first &pound;29, which is refundable until your group starts on 12 January.</p></details>
+  <details><summary>When are the sessions?</summary><p>Group sessions are planned for Monday 7.30pm, Wednesday 7.30pm or Thursday 12.30pm (you choose one), plus the club session on Thursday at 7.30pm, which is recorded. Times are confirmed by 5 January.</p></details>
+  <details><summary>Do I pay anything now?</summary><p>No. Saving your place is free. In early January you confirm it with your first &pound;19, which is refundable until your group starts on 12 January.</p></details>
   <details><summary>What happens if I miss a session?</summary><p>Your coach will message you within a working day to help you back in, with an easier option if you need one. You won't be told off. Life happens.</p></details>
   <details><summary>I'm losing weight. Is this a diet programme?</summary><p>No. Strenda is about building strength, whatever your goal. If you're losing weight in any way, we'll help you build strength alongside it. We don't give advice on medication or diets; your GP, pharmacist or dietitian is the right person for that.</p></details>
   <details><summary>I'm pregnant or have recently had a baby. Can I join?</summary><p>Please speak to your midwife or GP before starting any new exercise. Our founding groups aren't designed for pregnancy, so we'd rather not guess. We plan to open pregnancy and postnatal groups later. Save your place and tell us, and we'll let you know first.</p></details>
