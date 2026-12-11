@@ -65,7 +65,7 @@ select{width:100%;min-height:56px;border-radius:16px;border:2px solid var(--line
 <section class="step on" data-step="intro">
   <h1>Let's find your group.</h1>
   <p class="sub">Five quick questions, about a minute. Then we'll save your founding place in Strenda Club. It's free to save.</p>
-  <div class="fact" style="margin-top:8px"><p class="eyebrow">Founding groups</p><h2>Start together on Monday 12 January</h2><p>Small online groups, two live 30-minute sessions a week, and a coach who checks in when you miss one.</p></div>
+  <div class="fact" style="margin-top:8px"><p class="eyebrow">Founding groups</p><h2>Start together on Monday 11 January</h2><p>Small online groups, two live 30-minute sessions a week, and a coach who checks in when you miss one.</p></div>
   <button class="btn" data-next>Let's go</button>
 </section>
 
@@ -73,9 +73,9 @@ select{width:100%;min-height:56px;border-radius:16px;border:2px solid var(--line
   <h1>What brings you here?</h1>
   <p class="sub">Pick the one that fits best.</p>
   <div class="opts">
-    <button class="opt" data-v="Losing weight and want to get stronger"><span class="ic">&#9878;&#65039;</span>I'm losing weight and want to get stronger<span class="tick"></span></button>
+    <button class="opt" data-v="Want to feel strong again"><span class="ic">&#128170;</span>I want to feel strong again<span class="tick"></span></button>
     <button class="opt" data-v="Started and stopped before"><span class="ic">&#128260;</span>I've started and stopped exercise before<span class="tick"></span></button>
-    <button class="opt" data-v="Perimenopause or menopause"><span class="ic">&#127800;</span>I'm going through perimenopause or menopause<span class="tick"></span></button>
+    <button class="opt" data-v="Short on time"><span class="ic">&#9200;</span>I'm busy and short on time<span class="tick"></span></button>
     <button class="opt" data-v="Something else"><span class="ic">&#10024;</span>Something else<span class="tick"></span></button>
   </div>
 </section>
@@ -154,7 +154,7 @@ select{width:100%;min-height:56px;border-radius:16px;border:2px solid var(--line
 <section class="step done" data-step="done">
   <div class="ok" aria-hidden="true"></div>
   <h1>Your place is saved.</h1>
-  <p class="sub">We'll email you in early January to confirm your place before your group starts on 12 January.</p>
+  <p class="sub">We'll email you in early January to confirm your place before your group starts on 11 January.</p>
   <a class="btn" href="index.html">Back to Strenda</a>
 </section>
 
@@ -168,9 +168,9 @@ select{width:100%;min-height:56px;border-radius:16px;border:2px solid var(--line
   var q = new URLSearchParams(location.search);
   var src = (q.get('source') || q.get('utm_content') || q.get('utm_source') || 'direct').replace(/[^\w-]/g, '').slice(0, 60);
   var facts = {
-    'Losing weight and want to get stronger': ['Strength while you lose weight', 'Keep the strong, lose the rest', 'When weight comes off, you want to keep your strength. Two or three short strength sessions a week help you do exactly that, and your plan is built around it.'],
+    'Want to feel strong again': ['Strong for real life', 'Everyday strength', 'Lifting the shopping, the kids or a suitcase without thinking about it. Two short strength sessions a week build exactly that, and your plan is built around it.'],
     'Started and stopped before': ['You are not the problem', 'About half', 'of people who start a new exercise routine stop within six months. Not because they are lazy, but because most plans leave you to keep going on your own. Strenda doesn\'t.'],
-    'Perimenopause or menopause': ['Built for these years', 'Strength matters more now', 'Strength training is one of the best things you can do for your muscles and bones through perimenopause and menopause. You\'ll do it with a group who get it.'],
+    'Short on time': ['Built for busy weeks', '30 minutes, twice a week', 'Two live sessions a week, and 10-minute classes for the days that run away from you. If a week goes wrong, your coach helps you back in.'],
     'Something else': ['Whatever brought you here', 'Your plan starts where you are', 'Tell us a little more and we\'ll build your plan around you. Every exercise has easier and harder versions.']
   };
   function count(name) { try { if (GOATCOUNTER && window.goatcounter && goatcounter.count) goatcounter.count({ path: 'quiz-' + name, title: name, event: true }); } catch (e) {} }
@@ -219,7 +219,7 @@ select{width:100%;min-height:56px;border-radius:16px;border:2px solid var(--line
   function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
   function buildSummary() {
     var t = ans.times.filter(function (x) { return x !== 'None of these suit me'; });
-    var rows = [['Your focus', ans.reason], ['Your group time', t.length ? t.join(' or ') : 'We\'ll find a time with you'], ['Starting level', ans.level], ['First session', 'Week of 12 January'], ['Where', 'Online, from home']];
+    var rows = [['Your focus', ans.reason], ['Your group time', t.length ? t.join(' or ') : 'We\'ll find a time with you'], ['Starting level', ans.level], ['First session', 'Week of 11 January'], ['Where', 'Online, from home']];
     document.getElementById('sum').innerHTML = rows.map(function (r) { return '<div><span>' + esc(r[0]) + '</span><b>' + esc(r[1]) + '</b></div>'; }).join('');
   }
   function answers() { return 'reason: ' + ans.reason + ' | barriers: ' + ans.barriers.join(', ') + ' | level: ' + ans.level + ' | times: ' + ans.times.join(', ') + ' | region: ' + ans.region; }
